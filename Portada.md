@@ -7,7 +7,7 @@ Algoritmos y Estructuras de Datos I
 Proyecto 2: Árbol Genealógico 
 
 Integrantes:
-- Math 
+- Mathias Calvo Fernandez
 - Kristel Valverde Gómez 
 
 II Semestre 2025
