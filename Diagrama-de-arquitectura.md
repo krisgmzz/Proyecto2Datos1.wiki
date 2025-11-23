@@ -22,17 +22,19 @@ Esta capa contiene las reglas de negocio del árbol genealógico, la administrac
 Un elemento importante aquí es la integración con un servicio externo de mapas interactivos basado en OpenStreetMap, el cual se consume desde esta misma capa. Esto permite que el formulario de mapa pueda mostrar ubicaciones relevantes del árbol genealógico sin que la UI tenga que gestionar la obtención o el procesamiento de los datos cartográficos.
 </p>
 **3. Capa de datos **
+<p align="justify">
 La capa de datos está centrada en la persistencia de información utilizando un componente llamado **JsonDataStore**. Este módulo permite:
 * Guardar la información del árbol en archivos JSON.
 * Cargar los datos nuevamente cuando la aplicación inicia.
 * Realizar los procesos de serialización y deserialización, transformando los objetos internos del proyecto en archivos JSON y viceversa.
 Gracias a esta capa, la lógica de la aplicación no necesita conocer detalles técnicos sobre cómo se almacenan los datos; simplemente solicita guardar o recuperar la información y recibe los objetos correspondientes.
-
+</p>
 **4. Módulo para Pruebas Unitarias (MSTest)**
+<p align="justify">
 Finalmente, la arquitectura incorpora un módulo dedicado exclusivamente a las pruebas unitarias, implementadas con **MSTest**. Este módulo se organiza en diferentes conjuntos de pruebas, entre ellos:
 * DistanciasPruebas: validar cálculos relacionados con la distancia dentro del árbol.
 * EdadesPruebas: comprobar el cálculo de edades y fechas dentro de las genealogías. 
 * GrafoPruebas: validar estructuras y relaciones de la clase Grafo 
 * GrafoAdicionalPruebas: validar más estructuras y relaciones de la clase Grafo 
 Este módulo asegura la robustez y estabilidad del sistema, detectando errores antes de que lleguen a la capa de presentación o al usuario final.
-
+</p>
