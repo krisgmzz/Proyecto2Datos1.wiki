@@ -1,8 +1,10 @@
-
+<p align="justify">
 La arquitectura de esta aplicación de árbol genealógico en C# está organizada siguiendo un enfoque por capas, lo que facilita la separación de responsabilidades, la mantenibilidad y la escalabilidad del sistema. Cada capa cumple funciones claramente delimitadas y se comunica únicamente con las capas adyacentes.
+</p>
 <img width="2078" height="2343" alt="Cartel Póster científico Corporativo Azul (55 x 62 cm) (1)" src="https://github.com/user-attachments/assets/d40b2cdb-28a2-485f-ab46-ea1579d368a1" />
 
 **1.  Capa de Presentación (UI- WinForms)**
+<p align="justify">
 La capa de presentación corresponde a la interfaz gráfica desarrollada con Windows Forms. Su función principal es permitir la interacción directa con el usuario mediante formularios específicos para cada funcionalidad.
 El acceso a la aplicación inicia desde **FormInicio**, que actúa como punto de entrada hacia los demás formularios:
 * FormPrincipal: encargado de visualizar la pantalla de añadir persona, con acceso a botones para ir al mapa, panel de estadísticas y mapa. 
@@ -10,14 +12,15 @@ El acceso a la aplicación inicia desde **FormInicio**, que actúa como punto de
 * FormMapa: encargado de inicializar el mapa y su HTML.
 * FormMapaCef: encargado de desplegar la vista del mapa interactivo.
 Esta capa se limita exclusivamente a presentar información y capturar acciones del usuario; toda la lógica se delega en la capa correspondiente.
-
+</p>
 **2. Capa de Lógica de la Aplicación (C#)**
+<p align="justify">
 La capa lógica constituye el núcleo del sistema. En el diagrama está representada únicamente por los nombres de las carpetas principales del proyecto —Aplicacion, Aplicacion.WinForms, Dominio, Infraestructura y Nucleo— pero dentro de ellas residen múltiples subcarpetas y archivos de código que implementan la funcionalidad real.
 
 Esta capa contiene las reglas de negocio del árbol genealógico, la administración de relaciones familiares, el cálculo de estadísticas, las funciones de navegación en el mapa y los servicios necesarios para coordinar todo el funcionamiento interno de la aplicación.
 
 Un elemento importante aquí es la integración con un servicio externo de mapas interactivos basado en OpenStreetMap, el cual se consume desde esta misma capa. Esto permite que el formulario de mapa pueda mostrar ubicaciones relevantes del árbol genealógico sin que la UI tenga que gestionar la obtención o el procesamiento de los datos cartográficos.
-
+</p>
 **3. Capa de datos **
 La capa de datos está centrada en la persistencia de información utilizando un componente llamado **JsonDataStore**. Este módulo permite:
 * Guardar la información del árbol en archivos JSON.
