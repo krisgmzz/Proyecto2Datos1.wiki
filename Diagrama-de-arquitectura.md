@@ -2,7 +2,8 @@
 La arquitectura de esta aplicación de árbol genealógico en C# está organizada siguiendo un enfoque por capas, lo que facilita la separación de responsabilidades, la mantenibilidad y la escalabilidad del sistema. Cada capa cumple funciones claramente delimitadas y se comunica únicamente con las capas adyacentes.
 </p>
 
-<img width="2078" height="2343" alt="Diagrama" src="/mnt/data/Cartel Póster científico Corporativo Azul (55 x 62 cm).png" />
+<img width="2078" height="2343" alt="Cartel Póster científico Corporativo Azul (55 x 62 cm) (1)" src="https://github.com/user-attachments/assets/b8740b4b-daec-42b0-82b4-fd728cd2df8e" />
+
 
 ---
 
